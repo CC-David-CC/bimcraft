@@ -128,6 +128,8 @@ export function mountEditingAddons(ctx) {
   /** Save as IFC: a NEW file, never the original (desktop: the save dialog, named "<name> (edited).ifc"; browser: a
    *  download, as before). host.js W2.19. */
   async function saveIfc() {
+    // A queued WebOS save is not a confirmed write. Keep any pending discard open.
+    if (window.wasmBindings?.requestSave) { window.wasmBindings.requestSave(); return false; }
     if (ST.vaultUi) { const ro = await ST.vaultUi.saveBlocked(); if (ro) { status(ro, true); return false; } }   // 0.8 SU.1058: a vault file is saved over only while checked out to you
     if (!ctx.unsavedIn(ST.editor) && !ST.picturesUi?.wantBundle()) return true;
     ST.bimShell?.stampSave?.();   // 0.9 DI.1: the drawing details' save time, only when details were written

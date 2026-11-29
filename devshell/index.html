@@ -16,7 +16,7 @@
       d.setAttribute('data-space', s);
     })();
   </script>
-  <title>BimCraft — dev shell</title>
+  <title>WebOS Building Modeler — dev shell</title>
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="stylesheet" href="/assets/js/bootstrap/current/bootstrap.min.css">
   <link rel="stylesheet" href="/assets/vendor/bootstrap-icons/current/bootstrap-icons.min.css">
@@ -39,14 +39,14 @@
 </head>
 <body class="app-shell layer-blue">
 <header class="app-bar">
-  <span class="app-bar-mark" aria-hidden="true"><i class="bi bi-bounding-box"></i></span>
+  <span class="app-bar-mark" aria-hidden="true"><i class="bi bi-buildings"></i></span>
   <div class="app-bar-name">
     <span class="layer-swatch" aria-hidden="true"></span>
-    <span>BimCraft</span>
+    <span>WebOS Building Modeler</span>
     <span class="app-bar-area">Dev shell</span>
   </div>
-  <nav class="app-bar-links" aria-label="BimCraft">
-    <a href="https://getcadcraft.com/apps/bimcraft">About BimCraft</a>
+  <nav class="app-bar-links" aria-label="WebOS Building Modeler">
+    <a href="https://getcadcraft.com/apps/bimcraft">Based on BimCraft</a>
   </nav>
   <button type="button" class="app-bar-btn app-bar-help" data-help-open aria-expanded="false" title="Help (F1)" hidden><i class="bi bi-question-circle" aria-hidden="true"></i><span class="app-bar-btn-label">Help</span></button>
   <button type="button" class="app-bar-btn app-bar-settings" data-settings-open aria-haspopup="dialog" aria-expanded="false" title="Settings (Ctrl+,)" hidden><i class="bi bi-gear" aria-hidden="true"></i><span class="app-bar-btn-label">Settings</span></button>
@@ -1101,27 +1101,27 @@
 </main>
 <script>(function () { try { var v = JSON.parse(localStorage.getItem("cc-app-settings:bimcraft") || '{}').ui; if (typeof v === 'number' && v >= 0.8 && v <= 1.4 && v !== 1) { document.documentElement.style.setProperty('--shell-ui', String(v)); document.documentElement.classList.add('shell-ui-sized'); } } catch (e) {} })();</script>
 <script>(function () { try { var v = JSON.parse(localStorage.getItem("cc-app-settings:bimcraft") || '{}').density; if (v === 'compact') document.documentElement.setAttribute('data-cc-density', 'compact'); } catch (e) {} })();</script>
-<dialog class="shell-settings shell-settings-wide" data-app-settings data-app="bimcraft" data-app-name="BimCraft" data-panels="move window" data-shell-ui data-shell-07 aria-labelledby="shell-settings-h">
+<dialog class="shell-settings shell-settings-wide" data-app-settings data-app="bimcraft" data-app-name="WebOS Building Modeler" data-panels="move window" data-shell-ui data-shell-07 aria-labelledby="shell-settings-h">
   <form method="dialog" class="shell-dlg">
     <div class="shell-dlg-head">
-      <h2 id="shell-settings-h">BimCraft settings</h2>
+      <h2 id="shell-settings-h">WebOS Building Modeler settings</h2>
       <button type="submit" class="shell-x" aria-label="Close"><i class="bi bi-x-lg" aria-hidden="true"></i></button>
     </div>
     <div class="shell-tabrow">
           <div class="shell-tabs" role="tablist" aria-label="Settings" data-settings-tabs hidden>
-        <button type="button" role="tab" id="shell-tab-app" aria-controls="shell-pane-app" aria-selected="true" data-settings-tab="app">BimCraft</button>
+        <button type="button" role="tab" id="shell-tab-app" aria-controls="shell-pane-app" aria-selected="true" data-settings-tab="app">WebOS Building Modeler</button>
         <button type="button" role="tab" id="shell-tab-general" aria-controls="shell-pane-general" aria-selected="false" tabindex="-1" data-settings-tab="general">Global</button>
       </div>
               <div class="shell-dlg-ver" data-version-set>
       <dl class="shell-version">
         <div><dt>Version</dt>
-        <dd><span data-version-label>BimCraft dev (working copy)</span> <span data-version-where data-where-desktop="Desktop" data-where-mobile="Mobile">– Browser</span></dd></div>
+        <dd><span data-version-label>WebOS Building Modeler dev (working copy)</span> <span data-version-where data-where-desktop="Desktop" data-where-mobile="Mobile">– Browser</span></dd></div>
       </dl>
                 </div>
     </div>
     <div class="shell-dlg-body">
               <section class="shell-pane" id="shell-pane-app" role="tabpanel" aria-labelledby="shell-tab-app" data-settings-pane="app">
-          <p class="shell-hint-text shell-pane-lede">These settings are only for BimCraft, and you can change them only here, in the app.</p>
+          <p class="shell-hint-text shell-pane-lede">These settings are only for WebOS Building Modeler, and you can change them only here, in the app.</p>
                     <fieldset class="shell-set shell-set-wide" data-input-set>
             <legend>Menus, keys and mouse</legend>
             <div data-input-settings><p class="shell-hint-text">Loading the menu styles…</p></div>
@@ -1363,7 +1363,7 @@
         <div class="shell-btns">
           <button type="button" class="btn-line btn-sm-cc" data-layout-reset><i class="bi bi-arrow-counterclockwise" aria-hidden="true"></i> Reset the layout</button>
         </div>
-        <p class="shell-hint-text">Puts the toolbar (order, lock and buttons), the panels, the screen mode and the menu style back to how BimCraft starts. Your theme, language, sizes and BimCraft&#039;s own settings stay as they are.</p>
+        <p class="shell-hint-text">Puts the toolbar (order, lock and buttons), the panels, the screen mode and the menu style back to how WebOS Building Modeler starts. Your theme, language, sizes and WebOS Building Modeler&#039;s own settings stay as they are.</p>
         </section>
       </fieldset>
             <fieldset data-sec-group="interface" class="shell-set" data-icons-set>
@@ -1532,7 +1532,7 @@
       <fieldset data-sec-group="interface" class="shell-set">
         <legend>Screen</legend>
         <div class="shell-row">
-          <label for="shell-screen">When BimCraft opens</label>
+          <label for="shell-screen">When WebOS Building Modeler opens</label>
           <select id="shell-screen" class="select-cc" name="screen">
             <option value="normal">Normal view</option>
             <option value="full">Full screen</option>
@@ -1637,7 +1637,7 @@
                           <option value="1.4">140 %</option>
                       </select>
         </div>
-        <p class="shell-hint-text">The bars, toolbars, panels and dialogs of BimCraft, bigger or smaller; the drawing keeps its own zoom. Panel text size works on top of it.</p>
+        <p class="shell-hint-text">The bars, toolbars, panels and dialogs of WebOS Building Modeler, bigger or smaller; the drawing keeps its own zoom. Panel text size works on top of it.</p>
                         <div class="shell-row">
           <label for="shell-density">Layout density</label>
           <select id="shell-density" class="select-cc" name="density" data-density>
@@ -1645,7 +1645,7 @@
             <option value="compact">Compact</option>
           </select>
         </div>
-        <p class="shell-hint-text">Compact tightens the row heights, panel padding, toolbar buttons and panel text of BimCraft, so more fits on the screen. A touch screen keeps its large targets either way.</p>
+        <p class="shell-hint-text">Compact tightens the row heights, panel padding, toolbar buttons and panel text of WebOS Building Modeler, so more fits on the screen. A touch screen keeps its large targets either way.</p>
                 <div class="shell-row">
           <label for="shell-zoom">Panel text size</label>
           <select id="shell-zoom" class="select-cc" name="zoom">
@@ -1689,8 +1689,8 @@
       <fieldset class="shell-set shell-set-wide" data-addons-set hidden>
         <legend>Add-ons</legend>
         <ul class="shell-addons" data-addons-list></ul>
-        <p class="shell-hint-text" data-addons-none hidden>Nothing added to BimCraft yet. Add-ons you add in the Library show here and follow your account to every edition.</p>
-        <p class="shell-hint-text">Add-ons add features to BimCraft. Switching one off takes effect at once; some need a reload to go completely.</p>
+        <p class="shell-hint-text" data-addons-none hidden>Nothing added to WebOS Building Modeler yet. Add-ons you add in the Library show here and follow your account to every edition.</p>
+        <p class="shell-hint-text">Add-ons add features to WebOS Building Modeler. Switching one off takes effect at once; some need a reload to go completely.</p>
                 <p class="shell-acc-actions"><a class="btn btn-sm btn-primary" href="https://getcadcraft.com/library/addons?app=bim" target="_blank" rel="noopener"><i class="bi bi-box-arrow-up-right" aria-hidden="true"></i> Browse the Library</a></p>
         <p class="shell-hint-text shell-addon-dev" data-addons-dev hidden>Developer mode is on: add-ons that are not signed can load. Only use add-ons you trust.</p>
       </fieldset>
@@ -1698,7 +1698,7 @@
             </section>
     </div>
     <div class="shell-dlg-foot">
-      <button type="button" class="btn-line btn-sm-cc" data-settings-reset>Reset BimCraft settings</button>
+      <button type="button" class="btn-line btn-sm-cc" data-settings-reset>Reset WebOS Building Modeler settings</button>
       <button type="submit" class="btn-plot btn-sm-cc">Done</button>
     </div>
   </form>
@@ -1712,29 +1712,29 @@
 <script type="application/json" id="cc-phone">{"app":"bimcraft","phone":{"toolbar":"[data-toolbar]","options":"[data-modelbar]","hint":"[data-model-hint], .bc-status"}}</script>
 <script src="/assets/js/app-phone.js" defer></script>
 <script type="module" src="/assets/js/help-panel.js"></script>
-<script type="application/json" id="cc-workspace">{"app":"bimcraft","appName":"BimCraft","layouts":["docked","toolbox","drafting"],"builtins":{"docked":"{\n  \u0022format\u0022: \u0022cadcraft-workspace\u0022,\n  \u0022version\u0022: 1,\n  \u0022id\u0022: \u0022docked\u0022,\n  \u0022name\u0022: \u0022Ribbon and project browser\u0022,\n  \u0022nameKey\u0022: \u0022shell.ws.docked\u0022,\n  \u0022hintKey\u0022: \u0022shell.ws.docked.hint\u0022,\n  \u0022description\u0022: \u0022Ribbon tabs over the drawing, Properties and a browser stacked in the left panel, a tab for each open view, a status bar.\u0022,\n  \u0022author\u0022: \u0022CadCraft (from drsurfbum\u0027s workspace, BimCraft 0.7)\u0022,\n  \u0022license\u0022: \u0022Apache-2.0\u0022,\n  \u0022look\u0022: { \u0022density\u0022: \u0022regular\u0022, \u0022outline\u0022: \u0022faint\u0022, \u0022tabs\u0022: \u0022filled\u0022 },\n  \u0022blocks\u0022: [\n    { \u0022block\u0022: \u0022titlebar\u0022, \u0022place\u0022: \u0022top\u0022, \u0022order\u0022: 0, \u0022quick\u0022: [\u0022open\u0022, \u0022save\u0022, \u0022undo\u0022, \u0022redo\u0022], \u0022inventory\u0022: true },\n    { \u0022block\u0022: \u0022ribbon\u0022, \u0022place\u0022: \u0022top\u0022, \u0022order\u0022: 1, \u0022file\u0022: [\u0022open\u0022, \u0022save\u0022], \u0022collapse\u0022: true, \u0022tearOff\u0022: true },\n    { \u0022block\u0022: \u0022options\u0022, \u0022place\u0022: \u0022top\u0022, \u0022order\u0022: 2, \u0022commands\u0022: [\u0022clear\u0022] },\n    { \u0022block\u0022: \u0022toolbar\u0022, \u0022place\u0022: \u0022none\u0022 },\n    { \u0022block\u0022: \u0022palettes\u0022, \u0022place\u0022: \u0022left-panel\u0022, \u0022upper\u0022: \u0022properties\u0022, \u0022lower\u0022: [\u0022browser\u0022, \u0022panel\u0022] },\n    { \u0022block\u0022: \u0022viewtabs\u0022, \u0022place\u0022: \u0022view-top\u0022, \u0022order\u0022: 0, \u0022mode\u0022: \u0022open\u0022 },\n    { \u0022block\u0022: \u0022viewbar\u0022, \u0022place\u0022: \u0022view-bottom\u0022, \u0022order\u0022: 0, \u0022slots\u0022: [\u0022scale\u0022, \u0022detail\u0022, \u0022range\u0022, \u0022fit\u0022] },\n    { \u0022block\u0022: \u0022statusbar\u0022, \u0022place\u0022: \u0022bottom\u0022, \u0022order\u0022: 0 }\n  ]\n}\n","toolbox":"{\n  \u0022format\u0022: \u0022cadcraft-workspace\u0022,\n  \u0022version\u0022: 1,\n  \u0022id\u0022: \u0022toolbox\u0022,\n  \u0022name\u0022: \u0022Toolbox and info box\u0022,\n  \u0022nameKey\u0022: \u0022shell.ws.toolbox\u0022,\n  \u0022hintKey\u0022: \u0022shell.ws.toolbox.hint\u0022,\n  \u0022description\u0022: \u0022The app\u0027s toolbar across the top, an info box for the running tool or the picked element, a column of tools with your own slots on the left, a navigator with Properties on the right, a tab for every view, quick options at the bottom and an edit palette by the pointer.\u0022,\n  \u0022author\u0022: \u0022CadCraft\u0022,\n  \u0022license\u0022: \u0022Apache-2.0\u0022,\n  \u0022look\u0022: { \u0022density\u0022: \u0022regular\u0022, \u0022outline\u0022: \u0022box\u0022, \u0022tabs\u0022: \u0022underline\u0022 },\n  \u0022blocks\u0022: [\n    { \u0022block\u0022: \u0022toolbar\u0022, \u0022place\u0022: \u0022stage-top\u0022, \u0022order\u0022: 0 },\n    { \u0022block\u0022: \u0022infobox\u0022, \u0022place\u0022: \u0022stage-top\u0022, \u0022order\u0022: 1, \u0022slots\u0022: [\u0022level\u0022, \u0022tool\u0022, \u0022document\u0022] },\n    { \u0022block\u0022: \u0022toolbox\u0022, \u0022place\u0022: \u0022stage-left\u0022, \u0022order\u0022: 0, \u0022collapse\u0022: true, \u0022tearOff\u0022: true, \u0022mine\u0022: true },\n    { \u0022block\u0022: \u0022palettes\u0022, \u0022place\u0022: \u0022right-panel\u0022, \u0022upper\u0022: \u0022browser\u0022, \u0022lower\u0022: [\u0022properties\u0022, \u0022panel\u0022] },\n    { \u0022block\u0022: \u0022viewtabs\u0022, \u0022place\u0022: \u0022view-top\u0022, \u0022order\u0022: 0, \u0022mode\u0022: \u0022all\u0022 },\n    { \u0022block\u0022: \u0022quickbar\u0022, \u0022place\u0022: \u0022stage-bottom\u0022, \u0022order\u0022: 0, \u0022slots\u0022: [\u0022scale\u0022, \u0022detail\u0022, \u0022range\u0022, \u0022fit\u0022, \u0022layout\u0022, \u0022units\u0022] },\n    { \u0022block\u0022: \u0022petpalette\u0022, \u0022place\u0022: \u0022float\u0022 }\n  ]\n}\n","drafting":"{\n  \u0022format\u0022: \u0022cadcraft-workspace\u0022,\n  \u0022version\u0022: 2,\n  \u0022id\u0022: \u0022drafting\u0022,\n  \u0022name\u0022: \u0022Drafting\u0022,\n  \u0022nameKey\u0022: \u0022shell.ws.drafting\u0022,\n  \u0022hintKey\u0022: \u0022shell.ws.drafting.hint\u0022,\n  \u0022description\u0022: \u0022A 2D drafting workspace: the app mark and name at the top with the Craft menu, a menu bar, quick-access tools and a search box, a ribbon with contextual tabs, file tabs, a viewport label, view cube and navigation bar over the drawing, a command line, Model and Layout tabs and a status bar of toggles with the scale. Dark chrome.\u0022,\n  \u0022author\u0022: \u0022CadCraft\u0022,\n  \u0022license\u0022: \u0022Apache-2.0\u0022,\n  \u0022look\u0022: { \u0022density\u0022: \u0022compact\u0022, \u0022outline\u0022: \u0022box\u0022, \u0022tabs\u0022: \u0022underline\u0022, \u0022tone\u0022: \u0022dark\u0022 },\n  \u0022blocks\u0022: [\n    { \u0022block\u0022: \u0022titlebar\u0022, \u0022place\u0022: \u0022top\u0022, \u0022order\u0022: 0, \u0022quick\u0022: [\u0022new\u0022, \u0022open\u0022, \u0022save\u0022, \u0022saveas\u0022, \u0022print\u0022, \u0022undo\u0022, \u0022redo\u0022], \u0022menus\u0022: true, \u0022find\u0022: true, \u0022pins\u0022: true },\n    { \u0022block\u0022: \u0022menubar\u0022, \u0022place\u0022: \u0022top\u0022, \u0022order\u0022: 1, \u0022set\u0022: \u0022drafting\u0022, \u0022shell\u0022: false },\n    { \u0022block\u0022: \u0022ribbon\u0022, \u0022place\u0022: \u0022top\u0022, \u0022order\u0022: 2, \u0022file\u0022: [\u0022open\u0022, \u0022save\u0022], \u0022collapse\u0022: true, \u0022tearOff\u0022: true, \u0022more\u0022: true, \u0022slots\u0022: true, \u0022contextual\u0022: true },\n    { \u0022block\u0022: \u0022viewtabs\u0022, \u0022place\u0022: \u0022view-top\u0022, \u0022order\u0022: 0, \u0022mode\u0022: \u0022open\u0022 },\n    { \u0022block\u0022: \u0022viewlabel\u0022, \u0022place\u0022: \u0022view-tl\u0022, \u0022order\u0022: 0 },\n    { \u0022block\u0022: \u0022viewcube\u0022, \u0022place\u0022: \u0022view-tr\u0022, \u0022order\u0022: 0 },\n    { \u0022block\u0022: \u0022navbar\u0022, \u0022place\u0022: \u0022view-br\u0022, \u0022order\u0022: 0 },\n    { \u0022block\u0022: \u0022axes\u0022, \u0022place\u0022: \u0022view-bl\u0022, \u0022order\u0022: 0 },\n    { \u0022block\u0022: \u0022commandline\u0022, \u0022place\u0022: \u0022float\u0022, \u0022order\u0022: 0, \u0022history\u0022: true, \u0022log\u0022: true },\n    { \u0022block\u0022: \u0022modeltabs\u0022, \u0022place\u0022: \u0022view-bottom\u0022, \u0022order\u0022: 0 },\n    { \u0022block\u0022: \u0022statustoggles\u0022, \u0022place\u0022: \u0022bottom\u0022, \u0022order\u0022: 0, \u0022toggles\u0022: [\u0022grid\u0022, \u0022snap\u0022, \u0022ortho\u0022, \u0022polar\u0022, \u0022osnap\u0022, \u0022track\u0022, \u0022lineweight\u0022, \u0022transparency\u0022, \u0022cycle\u0022, \u0022isolate\u0022, \u0022annoscale\u0022] },\n    { \u0022block\u0022: \u0022statusbar\u0022, \u0022place\u0022: \u0022bottom\u0022, \u0022order\u0022: 1, \u0022tearOff\u0022: true }\n  ]\n}\n"},"addons":[]}</script>
+<script type="application/json" id="cc-workspace">{"app":"bimcraft","appName":"WebOS Building Modeler","layouts":["docked","toolbox","drafting"],"builtins":{"docked":"{\n  \u0022format\u0022: \u0022cadcraft-workspace\u0022,\n  \u0022version\u0022: 1,\n  \u0022id\u0022: \u0022docked\u0022,\n  \u0022name\u0022: \u0022Ribbon and project browser\u0022,\n  \u0022nameKey\u0022: \u0022shell.ws.docked\u0022,\n  \u0022hintKey\u0022: \u0022shell.ws.docked.hint\u0022,\n  \u0022description\u0022: \u0022Ribbon tabs over the drawing, Properties and a browser stacked in the left panel, a tab for each open view, a status bar.\u0022,\n  \u0022author\u0022: \u0022CadCraft (from drsurfbum\u0027s workspace, BimCraft 0.7)\u0022,\n  \u0022license\u0022: \u0022Apache-2.0\u0022,\n  \u0022look\u0022: { \u0022density\u0022: \u0022regular\u0022, \u0022outline\u0022: \u0022faint\u0022, \u0022tabs\u0022: \u0022filled\u0022 },\n  \u0022blocks\u0022: [\n    { \u0022block\u0022: \u0022titlebar\u0022, \u0022place\u0022: \u0022top\u0022, \u0022order\u0022: 0, \u0022quick\u0022: [\u0022open\u0022, \u0022save\u0022, \u0022undo\u0022, \u0022redo\u0022], \u0022inventory\u0022: true },\n    { \u0022block\u0022: \u0022ribbon\u0022, \u0022place\u0022: \u0022top\u0022, \u0022order\u0022: 1, \u0022file\u0022: [\u0022open\u0022, \u0022save\u0022], \u0022collapse\u0022: true, \u0022tearOff\u0022: true },\n    { \u0022block\u0022: \u0022options\u0022, \u0022place\u0022: \u0022top\u0022, \u0022order\u0022: 2, \u0022commands\u0022: [\u0022clear\u0022] },\n    { \u0022block\u0022: \u0022toolbar\u0022, \u0022place\u0022: \u0022none\u0022 },\n    { \u0022block\u0022: \u0022palettes\u0022, \u0022place\u0022: \u0022left-panel\u0022, \u0022upper\u0022: \u0022properties\u0022, \u0022lower\u0022: [\u0022browser\u0022, \u0022panel\u0022] },\n    { \u0022block\u0022: \u0022viewtabs\u0022, \u0022place\u0022: \u0022view-top\u0022, \u0022order\u0022: 0, \u0022mode\u0022: \u0022open\u0022 },\n    { \u0022block\u0022: \u0022viewbar\u0022, \u0022place\u0022: \u0022view-bottom\u0022, \u0022order\u0022: 0, \u0022slots\u0022: [\u0022scale\u0022, \u0022detail\u0022, \u0022range\u0022, \u0022fit\u0022] },\n    { \u0022block\u0022: \u0022statusbar\u0022, \u0022place\u0022: \u0022bottom\u0022, \u0022order\u0022: 0 }\n  ]\n}\n","toolbox":"{\n  \u0022format\u0022: \u0022cadcraft-workspace\u0022,\n  \u0022version\u0022: 1,\n  \u0022id\u0022: \u0022toolbox\u0022,\n  \u0022name\u0022: \u0022Toolbox and info box\u0022,\n  \u0022nameKey\u0022: \u0022shell.ws.toolbox\u0022,\n  \u0022hintKey\u0022: \u0022shell.ws.toolbox.hint\u0022,\n  \u0022description\u0022: \u0022The app\u0027s toolbar across the top, an info box for the running tool or the picked element, a column of tools with your own slots on the left, a navigator with Properties on the right, a tab for every view, quick options at the bottom and an edit palette by the pointer.\u0022,\n  \u0022author\u0022: \u0022CadCraft\u0022,\n  \u0022license\u0022: \u0022Apache-2.0\u0022,\n  \u0022look\u0022: { \u0022density\u0022: \u0022regular\u0022, \u0022outline\u0022: \u0022box\u0022, \u0022tabs\u0022: \u0022underline\u0022 },\n  \u0022blocks\u0022: [\n    { \u0022block\u0022: \u0022toolbar\u0022, \u0022place\u0022: \u0022stage-top\u0022, \u0022order\u0022: 0 },\n    { \u0022block\u0022: \u0022infobox\u0022, \u0022place\u0022: \u0022stage-top\u0022, \u0022order\u0022: 1, \u0022slots\u0022: [\u0022level\u0022, \u0022tool\u0022, \u0022document\u0022] },\n    { \u0022block\u0022: \u0022toolbox\u0022, \u0022place\u0022: \u0022stage-left\u0022, \u0022order\u0022: 0, \u0022collapse\u0022: true, \u0022tearOff\u0022: true, \u0022mine\u0022: true },\n    { \u0022block\u0022: \u0022palettes\u0022, \u0022place\u0022: \u0022right-panel\u0022, \u0022upper\u0022: \u0022browser\u0022, \u0022lower\u0022: [\u0022properties\u0022, \u0022panel\u0022] },\n    { \u0022block\u0022: \u0022viewtabs\u0022, \u0022place\u0022: \u0022view-top\u0022, \u0022order\u0022: 0, \u0022mode\u0022: \u0022all\u0022 },\n    { \u0022block\u0022: \u0022quickbar\u0022, \u0022place\u0022: \u0022stage-bottom\u0022, \u0022order\u0022: 0, \u0022slots\u0022: [\u0022scale\u0022, \u0022detail\u0022, \u0022range\u0022, \u0022fit\u0022, \u0022layout\u0022, \u0022units\u0022] },\n    { \u0022block\u0022: \u0022petpalette\u0022, \u0022place\u0022: \u0022float\u0022 }\n  ]\n}\n","drafting":"{\n  \u0022format\u0022: \u0022cadcraft-workspace\u0022,\n  \u0022version\u0022: 2,\n  \u0022id\u0022: \u0022drafting\u0022,\n  \u0022name\u0022: \u0022Drafting\u0022,\n  \u0022nameKey\u0022: \u0022shell.ws.drafting\u0022,\n  \u0022hintKey\u0022: \u0022shell.ws.drafting.hint\u0022,\n  \u0022description\u0022: \u0022A 2D drafting workspace: the app mark and name at the top with the Craft menu, a menu bar, quick-access tools and a search box, a ribbon with contextual tabs, file tabs, a viewport label, view cube and navigation bar over the drawing, a command line, Model and Layout tabs and a status bar of toggles with the scale. Dark chrome.\u0022,\n  \u0022author\u0022: \u0022CadCraft\u0022,\n  \u0022license\u0022: \u0022Apache-2.0\u0022,\n  \u0022look\u0022: { \u0022density\u0022: \u0022compact\u0022, \u0022outline\u0022: \u0022box\u0022, \u0022tabs\u0022: \u0022underline\u0022, \u0022tone\u0022: \u0022dark\u0022 },\n  \u0022blocks\u0022: [\n    { \u0022block\u0022: \u0022titlebar\u0022, \u0022place\u0022: \u0022top\u0022, \u0022order\u0022: 0, \u0022quick\u0022: [\u0022new\u0022, \u0022open\u0022, \u0022save\u0022, \u0022saveas\u0022, \u0022print\u0022, \u0022undo\u0022, \u0022redo\u0022], \u0022menus\u0022: true, \u0022find\u0022: true, \u0022pins\u0022: true },\n    { \u0022block\u0022: \u0022menubar\u0022, \u0022place\u0022: \u0022top\u0022, \u0022order\u0022: 1, \u0022set\u0022: \u0022drafting\u0022, \u0022shell\u0022: false },\n    { \u0022block\u0022: \u0022ribbon\u0022, \u0022place\u0022: \u0022top\u0022, \u0022order\u0022: 2, \u0022file\u0022: [\u0022open\u0022, \u0022save\u0022], \u0022collapse\u0022: true, \u0022tearOff\u0022: true, \u0022more\u0022: true, \u0022slots\u0022: true, \u0022contextual\u0022: true },\n    { \u0022block\u0022: \u0022viewtabs\u0022, \u0022place\u0022: \u0022view-top\u0022, \u0022order\u0022: 0, \u0022mode\u0022: \u0022open\u0022 },\n    { \u0022block\u0022: \u0022viewlabel\u0022, \u0022place\u0022: \u0022view-tl\u0022, \u0022order\u0022: 0 },\n    { \u0022block\u0022: \u0022viewcube\u0022, \u0022place\u0022: \u0022view-tr\u0022, \u0022order\u0022: 0 },\n    { \u0022block\u0022: \u0022navbar\u0022, \u0022place\u0022: \u0022view-br\u0022, \u0022order\u0022: 0 },\n    { \u0022block\u0022: \u0022axes\u0022, \u0022place\u0022: \u0022view-bl\u0022, \u0022order\u0022: 0 },\n    { \u0022block\u0022: \u0022commandline\u0022, \u0022place\u0022: \u0022float\u0022, \u0022order\u0022: 0, \u0022history\u0022: true, \u0022log\u0022: true },\n    { \u0022block\u0022: \u0022modeltabs\u0022, \u0022place\u0022: \u0022view-bottom\u0022, \u0022order\u0022: 0 },\n    { \u0022block\u0022: \u0022statustoggles\u0022, \u0022place\u0022: \u0022bottom\u0022, \u0022order\u0022: 0, \u0022toggles\u0022: [\u0022grid\u0022, \u0022snap\u0022, \u0022ortho\u0022, \u0022polar\u0022, \u0022osnap\u0022, \u0022track\u0022, \u0022lineweight\u0022, \u0022transparency\u0022, \u0022cycle\u0022, \u0022isolate\u0022, \u0022annoscale\u0022] },\n    { \u0022block\u0022: \u0022statusbar\u0022, \u0022place\u0022: \u0022bottom\u0022, \u0022order\u0022: 1, \u0022tearOff\u0022: true }\n  ]\n}\n"},"addons":[]}</script>
 <script src="/assets/js/app-propgrid.js" defer></script>
-<script type="application/json" id="cc-input">{"app":"bimcraft","appName":"BimCraft","registry":"/assets/apps/bimcraft/dev/input-bimcraft.js"}</script>
+<script type="application/json" id="cc-input">{"app":"bimcraft","appName":"WebOS Building Modeler","registry":"/assets/apps/bimcraft/dev/input-bimcraft.js"}</script>
 <script type="module" src="/assets/js/app-input-ui.js"></script>
-<script type="application/json" id="cc-devices">{"app":"bimcraft","appName":"BimCraft"}</script>
+<script type="application/json" id="cc-devices">{"app":"bimcraft","appName":"WebOS Building Modeler"}</script>
 <script type="module" src="/assets/js/app-devices-ui.js"></script>
-<script type="application/json" id="cc-calc">{"app":"bimcraft","appName":"BimCraft"}</script>
+<script type="application/json" id="cc-calc">{"app":"bimcraft","appName":"WebOS Building Modeler"}</script>
 <script type="module" src="/assets/js/app-calc.js"></script>
-<script type="application/json" id="cc-reasons">{"app":"bimcraft","appName":"BimCraft"}</script>
+<script type="application/json" id="cc-reasons">{"app":"bimcraft","appName":"WebOS Building Modeler"}</script>
 <script type="module" src="/assets/js/app-reasons.js"></script>
-<script type="application/json" id="cc-totals">{"app":"bimcraft","appName":"BimCraft"}</script>
+<script type="application/json" id="cc-totals">{"app":"bimcraft","appName":"WebOS Building Modeler"}</script>
 <script type="module" src="/assets/js/app-totals.js"></script>
-<script type="application/json" id="cc-lessons">{"app":"bimcraft","appName":"BimCraft"}</script>
+<script type="application/json" id="cc-lessons">{"app":"bimcraft","appName":"WebOS Building Modeler"}</script>
 <script type="module" src="/assets/js/app-lessons.js"></script>
-<script type="application/json" id="cc-ai-suggest">{"app":"bimcraft","appName":"BimCraft"}</script>
+<script type="application/json" id="cc-ai-suggest">{"app":"bimcraft","appName":"WebOS Building Modeler"}</script>
 <script type="module" src="/assets/js/app-ai-suggest.js"></script>
-<script type="application/json" id="cc-ai-activity">{"app":"bimcraft","appName":"BimCraft"}</script>
+<script type="application/json" id="cc-ai-activity">{"app":"bimcraft","appName":"WebOS Building Modeler"}</script>
 <script type="module" src="/assets/js/app-ai-activity.js"></script>
-<script type="application/json" id="cc-ai-ask">{"app":"bimcraft","appName":"BimCraft"}</script>
+<script type="application/json" id="cc-ai-ask">{"app":"bimcraft","appName":"WebOS Building Modeler"}</script>
 <script type="module" src="/assets/js/app-ai-ask.js"></script>
-<script type="application/json" id="cc-access">{"app":"bimcraft","appName":"BimCraft"}</script>
+<script type="application/json" id="cc-access">{"app":"bimcraft","appName":"WebOS Building Modeler"}</script>
 <script type="module" src="/assets/js/app-access.js"></script>
-<script type="application/json" id="cc-fields">{"app":"bimcraft","appName":"BimCraft"}</script>
+<script type="application/json" id="cc-fields">{"app":"bimcraft","appName":"WebOS Building Modeler"}</script>
 <script type="module" src="/assets/js/app-fields.js"></script>
 </body>
 </html>

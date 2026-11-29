@@ -182,6 +182,7 @@ import { LibraryPanel, licenseLabel } from './library-view.js';
 import { fromViewer, toViewer, snapToWall, PSETS, withVariant } from './ifc-place.js';
 import { sendHandoff, newHandoffId, putHandoff } from './handoff.js';
 import { getHost } from "./host.js";
+import { installWorkspace } from './webos-project.js';
 import { Autosave } from "./app-autosave.js";
 import { ifcJournal, recoverIfc, IFC_BASE, IFC_WHOLE } from "./history/ifc-journal.js";   // 0.11 PERF.24: autosave writes what changed
 import { withPictures, recoverPictures } from './autosave-pictures.js';   // 0.11 PERF.24 (perf-finish-11): pictures ride beside the journal
@@ -1444,9 +1445,9 @@ function init(root) {
     ST, ui, status, guard, redo, act, classOfId, showTab, afterEdit, addonSelection, tagLast, renderAddonExports, saveIfc, undo, entryOf, cur, open, unsavedIn, openHost, fileHost, IFC_TYPES, afterPick, showProps, keysOfGuid, clearProps, showMany, library, root,
     get libraryOn() { return libraryOn; },
   });
-
-
-
+  if (window !== window.parent && new URLSearchParams(location.search).has('webos')) {
+    installWorkspace({ ST, openIfc, renderChanges, renderModels, anyDirty });
+  }
 }
 
 function hasFiles(e) { return !!e.dataTransfer && [...e.dataTransfer.types].includes('Files'); }
