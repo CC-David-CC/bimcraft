@@ -50,6 +50,7 @@ ModelCraft's own geometry kernel, shared as an identical copy by the apps that h
 WebOS Building Modeler is based on BimCraft commit `79b603f6683f2f000b9e8346c1fc92cf466ab01d`.
 The WebOS changes provide the Files adapter, scoped browser storage, fork artwork and display text, and offline packaging checks.
 The original browser recipe references several shell inputs omitted from that source commit.
-The restored language bootstrap, Duncan workspace layout, and Bootstrap Icons 1.13.2 stylesheet, fonts and notices come from the [BimCraft 0.11.0 browser edition](https://github.com/getcadcraft/bimcraft/releases/tag/bimcraft-v0.11.0).
+The restored language bootstrap and Bootstrap Icons 1.13.2 stylesheet, fonts and notices come from the [BimCraft 0.11.0 browser edition](https://github.com/getcadcraft/bimcraft/releases/tag/bimcraft-v0.11.0).
 Its ZIP SHA-256 is `5430bea9cd230633c77adb4ab559ba32b43ab77bad341adaced0563c75f2f3bf`.
+The Apache-2.0 Duncan layout is pinned separately at SHA-256 `49c7380cd354ca9fa941276498abaa2ed471d1ae8a0f0457408330d64ee583d9` from the [upstream workspace catalog](https://getcadcraft.com/assets/workspaces/duncan.ccworkspace.json).
 The remaining application libraries use the exact versions and file digests in `devshell/vendor.json`.

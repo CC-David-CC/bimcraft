@@ -1,4 +1,15 @@
-# Building BimCraft from source
+# Building WebOS Building Modeler from source
+
+This fork of BimCraft uses the browser edition recipe below. For the WebOS Files adapter, start from a clean source checkout and run:
+
+```sh
+npm run fetch-vendor
+python3 webos/package.py --out /absolute/path/to/new-component
+```
+
+The component builder runs the edition recipe offline and records the source commit, tree, vendor manifest digest and payload hashes in `component-build.json`. In the WebOS assembly whose `apps/bimcraft` gitlink matches the source commit, pass `--bimcraft-site /absolute/path/to/new-component` to `node scripts/build_viewer.mjs`. The plain browser edition still runs independently.
+
+## Upstream browser recipe
 
 There is nothing to compile: BimCraft is plain ES modules, CSS and one page of markup that run in the browser. "Building"
 means running it locally, testing it, compiling its help, and packing the browser edition.
