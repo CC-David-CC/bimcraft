@@ -8,18 +8,8 @@ one when it comes from `http://` or `https://`.
 
 ## 1. Get it
 
-Pick one:
-
-- **Download the zip** `{{zip}}` from the releases page: {{releases}}
-  Check it if you like: the SHA-256 checksum is listed next to the download.
-- **Or build it from the source** (Node.js 20.19 or newer and PHP 8.1 or newer; the libraries are downloaded by exact
-  version and checked):
-
-  ```sh
-  git clone --branch v{{semver}} {{repo}}.git
-  cd {{slug}}
-  node devshell/edition.mjs --version {{version}}     # → dist/{{folder}}/
-  ```
+In the local fork checkout, run `npm run fetch-vendor` followed by
+`node devshell/edition.mjs --offline`. The generated folder is under `dist/`.
 
 ## 2. Put it on a web server
 

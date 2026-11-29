@@ -44,3 +44,12 @@ Written from buildingSMART's BCF 2.1 specification; the tests validate every fil
 ### 3D kernel (`m3d/`)
 
 ModelCraft's own geometry kernel, shared as an identical copy by the apps that have a 3D view.
+
+## WebOS browser fork
+
+WebOS Building Modeler is based on BimCraft commit `79b603f6683f2f000b9e8346c1fc92cf466ab01d`.
+The WebOS changes provide the Files adapter, scoped browser storage, fork artwork and display text, and offline packaging checks.
+The original browser recipe references several shell inputs omitted from that source commit.
+The restored language bootstrap, Duncan workspace layout, and Bootstrap Icons 1.13.2 stylesheet, fonts and notices come from the [BimCraft 0.11.0 browser edition](https://github.com/getcadcraft/bimcraft/releases/tag/bimcraft-v0.11.0).
+Its ZIP SHA-256 is `5430bea9cd230633c77adb4ab559ba32b43ab77bad341adaced0563c75f2f3bf`.
+The remaining application libraries use the exact versions and file digests in `devshell/vendor.json`.

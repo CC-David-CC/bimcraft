@@ -1,8 +1,17 @@
 /* SPDX-License-Identifier: Apache-2.0 */
 /* WebOS integration. The host owns file identity, writes and close decisions. */
+import { handoverBundleFiles } from './handover-docs.js';
+import { transient, embedFor } from './model-picture.js';
 import { IfcFile } from './ifc/model.js';
 
-export function installWorkspace({ ST, openIfc, renderChanges, renderModels, anyDirty }) {
+export function installWorkspace({ ST, openIfc, renderChanges, renderModels, anyDirty, status }) {
+  document.querySelector('[data-file-privacy]').textContent = 'Open and save editable IFC projects in My files.';
+  document.addEventListener('drop', event => {
+    if (!event.dataTransfer?.files.length) return;
+    event.preventDefault();
+    event.stopImmediatePropagation();
+    status('Import device files in My files, then choose Open.');
+  }, true);
   const identity = () => ST.mode === 'ifc' ? ST.editor : null;
   const revision = () => String(identity().api.file(identity().mid).version);
   let request = null;
@@ -32,12 +41,13 @@ export function installWorkspace({ ST, openIfc, renderChanges, renderModels, any
       // The host opens replacements in a fresh window. Validate before passing
       // bytes to the native loader, which also accepts partial STEP documents.
       const bytes = new Uint8Array(input);
-      const file = IfcFile.open(bytes);
       const decode = new TextDecoder();
       if (!/^\s*ISO-10303-21;/i.test(decode.decode(bytes.subarray(0, 128))) ||
-          !/END-ISO-10303-21;\s*$/i.test(decode.decode(bytes.subarray(-128))) ||
-          !/^IFC(?:2X3|4)(?:[A-Z0-9_]+)?$/.test(file.fileSchema) ||
-          file.errors.length || !file.ofType('IFCPROJECT').length) {
+          !/END-ISO-10303-21;\s*$/i.test(decode.decode(bytes.subarray(-128)))) {
+        throw Error('The file is incomplete or is not an editable IFC project.');
+      }
+      const file = IfcFile.open(bytes);
+      if (!file.fileSchema || file.schema.guessed || file.errors.length || !file.ofType('IFCPROJECT').length) {
         throw Error('The file is incomplete or is not an editable IFC project.');
       }
       await openIfc(bytes, new File([bytes], name, {type:'application/x-step'}));
@@ -46,8 +56,19 @@ export function installWorkspace({ ST, openIfc, renderChanges, renderModels, any
     project_snapshot() {
       const editor = identity();
       if (!editor) throw Error('Open or create an IFC building before saving.');
-      if (ST.picturesUi?.wantBundle()) throw Error('This model requires a bundle for its attachments. Export the bundle before saving a plain IFC.');
-      const bytes = editor.save();
+      if (ST.picturesUi?.wantBundle() || handoverBundleFiles(editor.api, editor.mid).length) {
+        throw Error('This project requires a bundle to preserve its attachments. The IFC was not saved.');
+      }
+      // The standalone writer can embed small pictures. Refuse a plain IFC
+      // when any referenced picture would be omitted from the confirmed copy.
+      const embedded = transient(editor, embedFor());
+      let bytes;
+      try {
+        if (embedded.result.left.length || embedded.result.lost.length) {
+          throw Error('Some pictures cannot be embedded in an IFC file. Your changes are still open.');
+        }
+        bytes = editor.save();
+      } finally { embedded.undo(); }
       return {bytes, revision:revision()};
     },
     project_saved(expected, name) {

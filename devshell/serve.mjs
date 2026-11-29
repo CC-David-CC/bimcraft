@@ -126,6 +126,11 @@ export function start(opts = {}) {
     }
     if (!fs.existsSync(file)) { res.writeHead(404, head); return res.end('Not found: ' + u.pathname); }
     const type = MIME[path.extname(file).toLowerCase()] || 'application/octet-stream';
+    if (/\.(?:json|js|md)$/.test(file) && (file.startsWith(path.join(APP_DIR, 'lang') + path.sep) || file.startsWith(path.join(APP_DIR, 'help') + path.sep))) {
+      const body = fs.readFileSync(file, 'utf8').replace(/\bBimCraft\b/g, 'WebOS Building Modeler');
+      res.writeHead(200, { ...head, 'Content-Type': type });
+      return res.end(req.method === 'HEAD' ? undefined : body);
+    }
     res.writeHead(200, { ...head, 'Content-Type': type, 'Content-Length': fs.statSync(file).size });
     if (req.method === 'HEAD') return res.end();
     fs.createReadStream(file).pipe(res);

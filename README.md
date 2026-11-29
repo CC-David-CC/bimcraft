@@ -1,6 +1,10 @@
-<img src="screenshots/icon.svg" alt="" width="64" height="64">
+<img src="devshell/site/favicon.svg" alt="" width="64" height="64">
 
-# BimCraft
+# WebOS Building Modeler
+
+An independent WebOS fork of BimCraft by The Data Design Group, Inc. The WebOS edition opens and saves editable IFC projects in My files. The standalone edition uses the browser file controls. Build from this checkout with the [browser edition recipe](BUILDING.md). The [source notice](NOTICE) and [third-party notices](THIRD_PARTY.md) accompany the application.
+
+## Upstream BimCraft
 
 One model. Every plan, section and schedule.
 

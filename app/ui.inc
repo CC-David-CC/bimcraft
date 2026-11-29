@@ -78,7 +78,7 @@ $__rvtPreview = $__rvtVer !== '' ? "/assets/vendor/$__rvtLib/$__rvtVer/rvt.js" :
       <?php /* recent files (host.js 1.4): the shell fills it with files it can reopen; empty = hidden */ ?>
       <div data-recent-files data-max="6"></div>
       <p class="bc-note"><i class="bi bi-hand-index" aria-hidden="true"></i> <?= Lang::e('ui.tip.drag') ?></p>
-      <p class="bc-note"><i class="bi bi-shield-check" aria-hidden="true"></i> <?= Lang::e('ui.privacy') ?></p>
+      <p class="bc-note" data-file-privacy><i class="bi bi-shield-check" aria-hidden="true"></i> <?= Lang::e('ui.privacy') ?></p>
     </section>
     <section class="bc-sec" data-changes hidden>
       <h2 class="bc-h"><?= Lang::e('ui.changes') ?></h2>

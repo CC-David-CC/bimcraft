@@ -64,7 +64,7 @@ export function lanDevices(size) { return lan ? lan.devices(size) : Promise.reso
  */
 let shareTimer = 0;
 function scheduleHardwareShare() {
-  if (shareTimer || !globalThis.window) return;
+  if (shareTimer || !globalThis.window || document.documentElement.dataset.edition === 'browser') return;
   const go = () => machine().then(({ facts, info }) => shareHardware({ facts, info, app: 'bimcraft',
     build: (document.querySelector('.app-bar-ver summary')?.textContent || '').trim() })).catch(() => {});
   shareTimer = setTimeout(() => (globalThis.requestIdleCallback ? globalThis.requestIdleCallback(go, { timeout: 10000 }) : go()), 20000);

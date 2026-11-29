@@ -236,7 +236,7 @@ ob_start();
 </body>
 </html>
 <?php
-$html = (string)ob_get_clean();
+$html = preg_replace('/(?<!Based on )\bBimCraft\b/', $app['name'], (string)ob_get_clean());
 if ($out !== null) {
     if (file_put_contents($out, $html) === false) { fwrite(STDERR, "devshell: cannot write $out\n"); exit(1); }
     fwrite(STDERR, "devshell: wrote $out (" . strlen($html) . " bytes, " . Lang::locale() . ")\n");

@@ -1446,7 +1446,7 @@ function init(root) {
     get libraryOn() { return libraryOn; },
   });
   if (window !== window.parent && new URLSearchParams(location.search).has('webos')) {
-    installWorkspace({ ST, openIfc, renderChanges, renderModels, anyDirty });
+    installWorkspace({ ST, openIfc, renderChanges, renderModels, anyDirty, status });
   }
 }
 
